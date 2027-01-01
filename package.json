@@ -1,0 +1,23 @@
+{
+  "name": "order-processing",
+  "version": "1.0.0",
+  "scripts": {
+    "order-service":     "ts-node src/services/orderService.ts",
+    "inventory-service": "ts-node src/services/inventoryService.ts",
+    "payment-service":   "ts-node src/services/paymentService.ts",
+    "saga-service":      "ts-node src/saga/sagaOrchestrator.ts",
+    "demo":              "ts-node src/demo.ts"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "pg": "^8.11.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.11.0",
+    "@types/uuid": "^9.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
